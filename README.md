@@ -1,1 +1,0 @@
-# repocolectivoUribe2026 🤖
